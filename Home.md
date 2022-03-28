@@ -18,26 +18,26 @@ The string commands to send to ESP
 * 	get ntp time - Gets the time from pool.ntp.org server
 
 The commands sent from the ESP to receiving device and example strings
-	esp:ssid=xxxxxx // The SSID the ESP is connected to
-	esp:ip address=192.168.1.16 // The IP address the ESP is connected to. If we get an IP address then we're connected to the internet
-	esp:ntp offset=-25200 // the timezone current offset
-	esp:ntp epoch=1625388728
-	esp:ntp day=Sunday
-	esp:ntp time=21:04:59
-	esp:weather id=800
-	esp:weather main=Clear
-	esp:description=clear sky
-	esp:icon=01d
-	esp:temp=69.62
-	esp:feels like=69.06
-	esp:temp min=58.44
-	esp:temp max=90.73
-	esp:humid=59
-	esp:wind=5.01
-	esp:timezone=-25200
-	esp:date receiving=07:52:01
-	esp:sunrise=04:43:52
-	esp:sunset=19:02:51
-	esp:year=2021
-	esp:city=Wildomar
+*       esp:ssid=xxxxxx // The SSID the ESP is connected to
+*  	esp:ip address=192.168.1.16 // The IP address the ESP is connected to. If we get an IP address then we're connected to the internet
+* 	esp:ntp offset=-25200 // the timezone current offset
+* 	esp:ntp epoch=1625388728
+* 	esp:ntp day=Sunday
+* 	esp:ntp time=21:04:59
+* 	esp:weather id=800
+* 	esp:weather main=Clear
+* 	esp:description=clear sky
+* 	esp:icon=01d
+* 	esp:temp=69.62
+* 	esp:feels like=69.06
+* 	esp:temp min=58.44
+* 	esp:temp max=90.73
+* 	esp:humid=59
+* 	esp:wind=5.01
+* 	esp:timezone=-25200
+* 	esp:date receiving=07:52:01
+* 	esp:sunrise=04:43:52
+* 	esp:sunset=19:02:51
+* 	esp:year=2021
+* 	esp:city=Wildomar
 
