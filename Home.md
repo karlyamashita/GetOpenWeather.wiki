@@ -7,10 +7,10 @@ The code will allow the module to connect to the internet and grab weather infor
 Using a serial program like Docklight or putty, you can send string commands with arguments to update the Wireless router credentials, API key, Zipcode and time offset.
 
 The string commands to send to ESP
-	set ssid= - Send with ssid of Wi-Firouter in quotes. e.g. set ssid=myssid
-	set password= - Send with password of Wi-Fi router in quotes. e.g. set password=mypassword
-	set api= - Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
-	set reset - Resets the ESP module
+	* set ssid= - Send with ssid of Wi-Firouter in quotes. e.g. set ssid=myssid
+	* set password= - Send with password of Wi-Fi router in quotes. e.g. set password=mypassword
+* 	set api= - Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
+* 	set reset - Resets the ESP module
 	set clear wifi - Clears the ssid and password of router credentials from the ESP
 	get json text - gets the raw data from openweather server
 	get weather info - Gets the weather from openweathermap.org server
