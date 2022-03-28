@@ -14,7 +14,7 @@ The string commands to send to ESP
 * 	set clear wifi - Clears the ssid and password of router credentials from the ESP
 * 	get json text - gets the raw data from openweather server
 * 	get weather info - Gets the weather from openweathermap.org server
-* 	set ntp offset= - Send with time offset in quotes. e.g. SET_SET_NTP_TIMEZONE"-25200"
+* 	set ntp offset= - Send with time offset in quotes. e.g. set ntp offset=-25200
 * 	get ntp time - Gets the time from pool.ntp.org server
 
 The commands sent from the ESP to receiving device and example strings
