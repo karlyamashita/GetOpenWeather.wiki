@@ -9,13 +9,13 @@ Using a serial program like Docklight or putty, you can send string commands wit
 The string commands to send to ESP
 *       set ssid= - Send with ssid of Wi-Firouter in quotes. e.g. set ssid=myssid
 *       set password= - Send with password of Wi-Fi router in quotes. e.g. set password=mypassword
-* 	set api= - Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
+*  	set api= - Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
 * 	set reset - Resets the ESP module
-	set clear wifi - Clears the ssid and password of router credentials from the ESP
-	get json text - gets the raw data from openweather server
-	get weather info - Gets the weather from openweathermap.org server
-	set ntp offset= - Send with time offset in quotes. e.g. SET_SET_NTP_TIMEZONE"-25200"
-	get ntp time - Gets the time from pool.ntp.org server
+* 	set clear wifi - Clears the ssid and password of router credentials from the ESP
+* 	get json text - gets the raw data from openweather server
+* 	get weather info - Gets the weather from openweathermap.org server
+* 	set ntp offset= - Send with time offset in quotes. e.g. SET_SET_NTP_TIMEZONE"-25200"
+* 	get ntp time - Gets the time from pool.ntp.org server
 
 The commands sent from the ESP to receiving device and example strings
 	esp:ssid=xxxxxx // The SSID the ESP is connected to
