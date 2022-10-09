@@ -11,10 +11,11 @@ The string commands to send to ESP
 *	set password= - Send with password of Wi-Fi router in quotes. e.g. set password=mypassword
 *	set api= - Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
 * 	set reset - Resets the ESP module
-* 	set clear wifi - Clears the ssid and password of router credentials from the ESP
-* 	get json text - gets the raw data from openweather server
+* 	set clear settings - Clears the ssid and password of router credentials from the ESP
+* 	get json text - gets the raw data from openweathermap.org server
 * 	get weather info - Gets the weather from openweathermap.org server
-* 	set ntp offset= - Send with time offset in quotes. e.g. set ntp offset=-25200
+*       set zipcode= - Set the zipcode for openweathermap.org to get info from that location.
+* 	set ntp offset= - Send with time offset in quotes. e.g. set ntp offset="-25200"
 * 	get ntp time - Gets the time from pool.ntp.org server
 
 The commands sent from the ESP to receiving device and example strings
