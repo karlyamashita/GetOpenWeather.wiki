@@ -1,6 +1,6 @@
 Welcome to the GetOpenWeather wiki!
 
-This is an Arduino project based of the ESP-01S WiFi module. The project is built in Visual Studio using Visual Micro plugin. If you prefer to compile and upload using the Arduino IDE you can just use the GetOpenWeather.ino file.
+This is an Arduino project based of the ESP-8266 and ESP-01S WiFi module. The project is built in Visual Studio using Visual Micro plugin. If you prefer to compile and upload using the Arduino IDE you can just use the GetOpenWeather.ino file.
 
 The code will allow the module to connect to the internet and grab weather information from openweathermap.org server. You will need to register for a new account and create an API key from openweathermap.org website. 
 
