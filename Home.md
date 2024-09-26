@@ -1,9 +1,11 @@
 Welcome to the GetOpenWeather wiki!
 
-This is an Arduino project based of the ESP-8266 and ESP-01S WiFi module. The project is built in Visual Studio using Visual Micro plugin. If you prefer to compile and upload using the Arduino IDE you can just use the GetOpenWeather.ino file.
+# Description
+This is an Arduino project based of the **ESP-8266** and **ESP-01S** WiFi module. The project is built in Visual Studio using Visual Micro plugin. If you prefer to compile and upload using the Arduino IDE you can just use the GetOpenWeather.ino file.
 
 The code will allow the module to connect to the internet and grab weather information from openweathermap.org server. You will need to register for a new account and create an API key from openweathermap.org website. 
 
+# Commands
 Using a serial program like Docklight or putty, you can send string commands with arguments to update the Wireless router credentials, API key, Zipcode and time offset.
 
 The string commands to send to ESP
@@ -18,7 +20,8 @@ The string commands to send to ESP
 * 	set ntp offset= - Send with time offset in quotes. e.g. set ntp offset="-25200"
 * 	get ntp time - Gets the time from pool.ntp.org server
 
-The commands sent from the ESP to receiving device and example strings
+# ESP-xxx Messages
+The commands sent from the ESP to receiving device (**Docklight**) and example returned strings
 *	esp:ssid=xxxxxx // The SSID the ESP is connected to
 *  	esp:ip address=192.168.1.16 // The IP address the ESP is connected to. If we get an IP address then we're connected to the internet
 * 	esp:ntp offset=-25200 // the timezone current offset
