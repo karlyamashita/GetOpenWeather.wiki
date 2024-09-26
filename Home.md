@@ -5,6 +5,8 @@ This is an Arduino project based of the **ESP-8266** and **ESP-01S** WiFi module
 
 The code will allow the module to connect to the internet and grab weather information from openweathermap.org server. You will need to register for a new account and create an API key from openweathermap.org website. 
 
+The code was written in **Visual Studio Code**. If you want to use the **Arduino Studio**, just open the **ino** sketch file.
+
 # Commands
 Using a serial program like Docklight or putty, you can send string commands with arguments to update the Wireless router credentials, API key, Zipcode and time offset.
 
