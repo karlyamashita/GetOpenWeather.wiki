@@ -11,16 +11,18 @@ The code was written in **Visual Studio Code**. If you want to use the **Arduino
 Using a serial program like Docklight or putty, you can send string commands with arguments to update the Wireless router credentials, API key, Zipcode and time offset.
 
 The string commands to send to ESP
-*	**set ssid=**  Send with ssid of Wi-Firouter in quotes. e.g. set ssid=myssid
-*	**set password=**  Send with password of Wi-Fi router in quotes. e.g. set password=mypassword
-*	**set api=**  Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx
-* 	**set reset**  Resets the ESP module
-* 	**set clear settings**  Clears the ssid and password of router credentials from the ESP
-* 	**get json text**  gets the raw data from openweathermap.org server
-* 	**get weather info**  Gets the weather from openweathermap.org server
-* 	**set zipcode=**  Set the zipcode for openweathermap.org to get info from that location.
-* 	**set ntp offset=**  Send with time offset in quotes. e.g. set ntp offset="-25200"
-* 	**get ntp time**  Gets the time from pool.ntp.org server
+| Command  | Description |
+| ------------- | ------------- |
+| set ssid= | Send with ssid of Wi-Firouter in quotes. e.g. set ssid=myssid |
+| set password= |  Send with password of Wi-Fi router in quotes. e.g. set password=mypassword |
+| set api= |  Send with Open Weather Map API key. e.g. set api=xxxxxxxxxxxxxxxxxxx |
+| set reset | Resets the ESP module |
+| set clear settings |  Clears the ssid and password of router credentials from the ESP |
+| get json text | gets the raw data from openweathermap.org server |
+| get weather info |  Gets the weather from openweathermap.org server |
+| set zipcode= |  Set the zipcode for openweathermap.org to get info from that location. |
+| set ntp offset= |  Send with time offset in quotes. e.g. set ntp offset="-25200" |
+| get ntp time |  Gets the time from pool.ntp.org server |
 
 # ESP-xxx Messages
 The commands sent from the ESP to receiving device (**Docklight**) and example returned strings
